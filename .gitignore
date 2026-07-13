@@ -1,0 +1,10 @@
+# Archivos de entorno y secretos
+.env
+
+# Carpetas de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos generados por los agentes
+TOP_SECRET.txt
+articulo_final.txt
